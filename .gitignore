@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Large Data files (Optional, but good practice if they can be regenerated)
+# keeping fuel-prices-for-be-assessment.csv as it's the input
+# keeping fuel_prices_with_loc.csv so the reviewer can run it immediately without waiting

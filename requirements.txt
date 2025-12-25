@@ -1,0 +1,9 @@
+
+django>=4.2
+djangorestframework
+requests
+geopy
+pandas
+numpy
+uszipcode==0.2.6
+sqlalchemy-mate==1.4.28.1
